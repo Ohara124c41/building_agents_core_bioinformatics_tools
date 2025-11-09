@@ -1,0 +1,65 @@
+{
+  "disease": "Idiopathic pulmonary fibrosis",
+  "generated_at": "2025-11-09T21:25:54.665338",
+  "method_summary": "Seed retrieval from Chroma (k=12) yielded a confidence of 0.70 with tau=0.66. Confidence exceeded tau, so the response relied on internal knowledge.",
+  "confidence": 0.704695476591587,
+  "limitations": [
+    "Only abstracts and accessible PDFs are ingested; paywalled full texts may be missing.",
+    "LLM-based extraction is validated against retrieved PMIDs but may miss subtle signals.",
+    "Information is for research use only and is not medical advice."
+  ],
+  "candidates": [
+    {
+      "rank": 1,
+      "drug_name": "flavopiridol",
+      "normalized_name": "flavopiridol",
+      "mechanism": "Flavopiridol inhibits CDK9, leading to reduced fibrotic marker expression and fibroblast proliferation.",
+      "evidence_tier": "preclinical",
+      "rationale": "Flavopiridol has demonstrated significant anti-fibrotic effects in vitro and in a mouse model of lung fibrosis. Its ability to suppress fibrotic markers and inhibit fibroblast activity suggests a potential therapeutic role in IPF.",
+      "score": 0.5,
+      "pmids": [
+        "40816528"
+      ],
+      "mechanism_terms": [
+        "CDK9",
+        "fibrosis",
+        "anti-fibrotic"
+      ],
+      "contexts": [
+        {
+          "model": "in_vitro",
+          "outcome": "benefit"
+        },
+        {
+          "model": "animal",
+          "outcome": "benefit"
+        }
+      ],
+      "extractor_confidence": 0.9
+    },
+    {
+      "rank": 2,
+      "drug_name": "disulfiram",
+      "normalized_name": "disulfiram",
+      "mechanism": "Disulfiram activates the COX-2/PGE2 pathway, which has antifibrotic effects in lung fibroblasts.",
+      "evidence_tier": "preclinical",
+      "rationale": "Disulfiram has shown potential antifibrotic effects by modulating the COX-2/PGE2 pathway in human lung fibroblasts. This suggests it may be beneficial in treating IPF.",
+      "score": 0.4575,
+      "pmids": [
+        "40359874"
+      ],
+      "mechanism_terms": [
+        "COX-2",
+        "PGE2",
+        "fibrosis"
+      ],
+      "contexts": [
+        {
+          "model": "in_vitro",
+          "outcome": "benefit"
+        }
+      ],
+      "extractor_confidence": 0.85
+    }
+  ]
+}

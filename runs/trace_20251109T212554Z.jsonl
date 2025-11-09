@@ -1,0 +1,5 @@
+{"timestamp": "2025-11-09T21:25:55.687789Z", "disease": "Amyotrophic lateral sclerosis", "step": "retrieve", "count": 12, "k": 12}
+{"timestamp": "2025-11-09T21:25:55.687953Z", "disease": "Amyotrophic lateral sclerosis", "step": "evaluate", "confidence": 0.6960079810023307, "tau": 0.66}
+{"timestamp": "2025-11-09T21:25:55.688107Z", "disease": "Amyotrophic lateral sclerosis", "step": "rerank", "top": 5}
+{"timestamp": "2025-11-09T21:26:02.946995Z", "disease": "Amyotrophic lateral sclerosis", "step": "extract", "candidate_count": 3}
+{"timestamp": "2025-11-09T21:26:02.962601Z", "disease": "Amyotrophic lateral sclerosis", "step": "synthesize", "candidates": 3, "json": "outputs/brief_amyotrophic-lateral-sclerosis.json", "markdown": "outputs/brief_amyotrophic-lateral-sclerosis.md"}

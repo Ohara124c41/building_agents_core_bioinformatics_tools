@@ -1,0 +1,5 @@
+{"timestamp": "2025-11-09T20:59:49.758802Z", "disease": "Glioblastoma", "step": "retrieve", "count": 12, "k": 12}
+{"timestamp": "2025-11-09T20:59:49.758964Z", "disease": "Glioblastoma", "step": "evaluate", "confidence": 0.6852164429426194, "tau": 0.66}
+{"timestamp": "2025-11-09T20:59:49.759204Z", "disease": "Glioblastoma", "step": "rerank", "top": 5}
+{"timestamp": "2025-11-09T21:00:00.019583Z", "disease": "Glioblastoma", "step": "extract", "candidate_count": 2}
+{"timestamp": "2025-11-09T21:00:00.051052Z", "disease": "Glioblastoma", "step": "synthesize", "candidates": 2, "json": "outputs/brief_glioblastoma.json", "markdown": "outputs/brief_glioblastoma.md"}

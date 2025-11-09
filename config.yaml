@@ -1,0 +1,51 @@
+udaciscan:
+  email: "ohara124c41@gmail.com"  # identifier for NCBI/Unpaywall
+
+  # --- Core agent settings ---
+  chroma_path: "data/chroma"
+  collection: "pubmed_seed"
+  model: "gpt-4o-mini"
+  embed_model: "text-embedding-3-small"
+  k: 12                 # top-k retrieval after reranking
+  tau: 0.66             # confidence threshold for live PubMed fetch
+  max_attempts: 1       # live-retrieval retries
+  live_fetch_n: 25      # PubMed records per live fetch
+
+  # --- Retrieval configuration ---
+  retrieval:
+    top_n_for_mean: 5              # how many top results to average
+    recency_window_years: 5        # doc age (years) for recency bonus
+    weights:
+      max: 0.50                    # strongest single-hit similarity
+      mean: 0.25                   # mean similarity over top_n_for_mean
+      margin: 0.15                 # separation between best hit and pack
+      recency: 0.10                # freshness bonus
+
+  # --- Scoring configuration ---
+  scoring:
+    evidence_weights:              # relative strength by tier
+      phase-3: 1.0
+      phase-2: 0.7
+      phase-1: 0.4
+      preclinical: 0.2
+
+    model_weights:                 # preference human > animal > in vitro
+      human: 1.0
+      animal: 0.6
+      in_vitro: 0.3
+
+    outcome_weights:               # direction of effect
+      benefit: 1.0
+      mixed: 0.5
+      no_effect: 0.1
+      harm: -0.5
+
+    weights:                       # blend coefficients (sum about 1.0)
+      tier: 0.30
+      quality: 0.25
+      mechanism: 0.20
+      volume: 0.15
+      confidence: 0.10
+
+    bonus:
+      human_benefit_phase2plus: 0.2  # extra credit for human Phase >=2 benefit

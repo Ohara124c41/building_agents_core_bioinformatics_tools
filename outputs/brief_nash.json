@@ -1,0 +1,61 @@
+{
+  "disease": "NASH",
+  "generated_at": "2025-11-09T21:25:37.856384",
+  "method_summary": "Seed retrieval from Chroma (k=12) yielded a confidence of 0.69 with tau=0.66. Confidence exceeded tau, so the response relied on internal knowledge.",
+  "confidence": 0.6927466258406639,
+  "limitations": [
+    "Only abstracts and accessible PDFs are ingested; paywalled full texts may be missing.",
+    "LLM-based extraction is validated against retrieved PMIDs but may miss subtle signals.",
+    "Information is for research use only and is not medical advice."
+  ],
+  "candidates": [
+    {
+      "rank": 1,
+      "drug_name": "denosumab",
+      "normalized_name": "denosumab",
+      "mechanism": "Denosumab inhibits RANKL, which may play a role in hepatic steatosis and inflammation associated with NASH.",
+      "evidence_tier": "phase-1",
+      "rationale": "This drug is hypothesized to impact the pathogenesis of NASH through its action on RANKL. Its existing approval for osteoporosis supports its safety for repurposing.",
+      "score": 0.5175,
+      "pmids": [
+        "33208241"
+      ],
+      "mechanism_terms": [
+        "RANKL",
+        "hepatic steatosis",
+        "inflammation"
+      ],
+      "contexts": [
+        {
+          "model": "animal",
+          "outcome": "mixed"
+        }
+      ],
+      "extractor_confidence": 0.85
+    },
+    {
+      "rank": 2,
+      "drug_name": "niclosamide ethanolamine",
+      "normalized_name": "niclosamide ethanolamine",
+      "mechanism": "Niclosamide ethanolamine activates the Nrf2 pathway, which is crucial for eliminating reactive oxygen species (ROS) associated with lipotoxicity in NASH.",
+      "evidence_tier": "preclinical",
+      "rationale": "This drug has shown potential in addressing the lipotoxicity that accelerates NASH progression. Its repositioning is supported by its FDA approval and safety profile.",
+      "score": 0.4625,
+      "pmids": [
+        "31035006"
+      ],
+      "mechanism_terms": [
+        "Nrf2",
+        "reactive oxygen species",
+        "lipotoxicity"
+      ],
+      "contexts": [
+        {
+          "model": "in_vitro",
+          "outcome": "benefit"
+        }
+      ],
+      "extractor_confidence": 0.9
+    }
+  ]
+}

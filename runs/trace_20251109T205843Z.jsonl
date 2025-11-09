@@ -1,0 +1,5 @@
+{"timestamp": "2025-11-09T20:58:45.367246Z", "disease": "Parkinson's disease", "step": "retrieve", "count": 12, "k": 12}
+{"timestamp": "2025-11-09T20:58:45.367246Z", "disease": "Parkinson's disease", "step": "evaluate", "confidence": 0.6759729951620101, "tau": 0.66}
+{"timestamp": "2025-11-09T20:58:45.367911Z", "disease": "Parkinson's disease", "step": "rerank", "top": 5}
+{"timestamp": "2025-11-09T20:58:46.871127Z", "disease": "Parkinson's disease", "step": "extract", "candidate_count": 0}
+{"timestamp": "2025-11-09T20:58:46.871882Z", "disease": "Parkinson's disease", "step": "synthesize", "candidates": 0, "json": "outputs\\brief_parkinson-s-disease.json", "markdown": "outputs\\brief_parkinson-s-disease.md"}

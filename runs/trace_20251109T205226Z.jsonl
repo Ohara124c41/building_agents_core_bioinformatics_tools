@@ -1,0 +1,5 @@
+{"timestamp": "2025-11-09T20:52:27.912366Z", "disease": "NASH", "step": "retrieve", "count": 12, "k": 12}
+{"timestamp": "2025-11-09T20:52:27.912515Z", "disease": "NASH", "step": "evaluate", "confidence": 0.6927507489919662, "tau": 0.66}
+{"timestamp": "2025-11-09T20:52:27.912665Z", "disease": "NASH", "step": "rerank", "top": 5}
+{"timestamp": "2025-11-09T20:52:38.177688Z", "disease": "NASH", "step": "extract", "candidate_count": 3}
+{"timestamp": "2025-11-09T20:52:38.186083Z", "disease": "NASH", "step": "synthesize", "candidates": 3, "json": "outputs/brief_nash.json", "markdown": "outputs/brief_nash.md"}

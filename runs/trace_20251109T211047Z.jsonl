@@ -1,0 +1,8 @@
+{"timestamp": "2025-11-09T21:10:51.053631Z", "disease": "Parkinson's disease", "step": "retrieve", "count": 12, "k": 12}
+{"timestamp": "2025-11-09T21:10:51.053773Z", "disease": "Parkinson's disease", "step": "evaluate", "confidence": 0.6759729951620101, "tau": 0.66}
+{"timestamp": "2025-11-09T21:10:51.054059Z", "disease": "Parkinson's disease", "step": "rerank", "top": 5}
+{"timestamp": "2025-11-09T21:10:53.307583Z", "disease": "Parkinson's disease", "step": "extract", "candidate_count": 0}
+{"timestamp": "2025-11-09T21:10:56.722218Z", "disease": "Parkinson's disease", "step": "live_fetch_retry", "added": 25, "fetched_pmids": ["41206819", "41206776", "41206637", "41206373", "41206012", "41205932", "41205817", "41205745", "41205731", "41205374"]}
+{"timestamp": "2025-11-09T21:10:57.473932Z", "disease": "Parkinson's disease", "step": "requery_after_empty", "attempt": 1, "confidence": 0.6759729951620101, "count": 12}
+{"timestamp": "2025-11-09T21:10:59.727560Z", "disease": "Parkinson's disease", "step": "extract_retry", "candidate_count": 0, "attempt": 1}
+{"timestamp": "2025-11-09T21:10:59.753984Z", "disease": "Parkinson's disease", "step": "synthesize", "candidates": 0, "json": "outputs/brief_parkinson-s-disease.json", "markdown": "outputs/brief_parkinson-s-disease.md"}

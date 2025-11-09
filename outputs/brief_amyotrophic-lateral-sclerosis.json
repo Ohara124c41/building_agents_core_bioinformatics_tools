@@ -1,0 +1,84 @@
+{
+  "disease": "Amyotrophic lateral sclerosis",
+  "generated_at": "2025-11-09T21:26:02.947214",
+  "method_summary": "Seed retrieval from Chroma (k=12) yielded a confidence of 0.70 with tau=0.66. Confidence exceeded tau, so the response relied on internal knowledge.",
+  "confidence": 0.6960079810023307,
+  "limitations": [
+    "Only abstracts and accessible PDFs are ingested; paywalled full texts may be missing.",
+    "LLM-based extraction is validated against retrieved PMIDs but may miss subtle signals.",
+    "Information is for research use only and is not medical advice."
+  ],
+  "candidates": [
+    {
+      "rank": 1,
+      "drug_name": "riluzole",
+      "normalized_name": "riluzole",
+      "mechanism": "Riluzole is believed to reduce glutamate release, thereby decreasing excitotoxicity in motor neurons.",
+      "evidence_tier": "phase-3",
+      "rationale": "Riluzole has shown modest benefits in ALS patients and is one of the few drugs approved for this condition. It acts by modulating glutamate levels, which are often elevated in ALS.",
+      "score": 1.0483,
+      "pmids": [
+        "35269543",
+        "37243319"
+      ],
+      "mechanism_terms": [
+        "glutamate",
+        "excitotoxicity"
+      ],
+      "contexts": [
+        {
+          "model": "human",
+          "outcome": "benefit"
+        }
+      ],
+      "extractor_confidence": 0.9
+    },
+    {
+      "rank": 2,
+      "drug_name": "edaravone",
+      "normalized_name": "edaravone",
+      "mechanism": "Edaravone is an antioxidant that helps to reduce oxidative stress in neurons.",
+      "evidence_tier": "phase-3",
+      "rationale": "Edaravone has been shown to provide modest benefits in slowing the decline of physical function in ALS patients. Its antioxidant properties are thought to protect motor neurons from damage.",
+      "score": 1.0433,
+      "pmids": [
+        "35269543",
+        "37243319"
+      ],
+      "mechanism_terms": [
+        "oxidative stress",
+        "antioxidant"
+      ],
+      "contexts": [
+        {
+          "model": "human",
+          "outcome": "benefit"
+        }
+      ],
+      "extractor_confidence": 0.85
+    },
+    {
+      "rank": 3,
+      "drug_name": "ambroxol",
+      "normalized_name": "ambroxol",
+      "mechanism": "Ambroxol enhances the activity of glucocerebrosidase, which may help in the metabolism of glycosphingolipids in ALS.",
+      "evidence_tier": "preclinical",
+      "rationale": "Ambroxol has shown potential in preclinical models of ALS by addressing metabolic dysregulation associated with the disease. Its ability to modulate lipid metabolism may offer therapeutic benefits.",
+      "score": 0.4608,
+      "pmids": [
+        "32739173"
+      ],
+      "mechanism_terms": [
+        "glucocerebrosidase",
+        "glycosphingolipids"
+      ],
+      "contexts": [
+        {
+          "model": "animal",
+          "outcome": "benefit"
+        }
+      ],
+      "extractor_confidence": 0.8
+    }
+  ]
+}

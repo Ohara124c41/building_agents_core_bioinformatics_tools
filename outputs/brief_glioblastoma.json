@@ -1,0 +1,58 @@
+{
+  "disease": "Glioblastoma",
+  "generated_at": "2025-11-09T21:25:45.881983",
+  "method_summary": "Seed retrieval from Chroma (k=12) yielded a confidence of 0.69 with tau=0.66. Confidence exceeded tau, so the response relied on internal knowledge.",
+  "confidence": 0.6852164429426194,
+  "limitations": [
+    "Only abstracts and accessible PDFs are ingested; paywalled full texts may be missing.",
+    "LLM-based extraction is validated against retrieved PMIDs but may miss subtle signals.",
+    "Information is for research use only and is not medical advice."
+  ],
+  "candidates": [
+    {
+      "rank": 1,
+      "drug_name": "metformin",
+      "normalized_name": "metformin",
+      "mechanism": "Metformin acts as an anti-angiogenic agent, targeting tumor neovascularization in glioblastoma.",
+      "evidence_tier": "preclinical",
+      "rationale": "Metformin has shown potential as a supplemental treatment for glioblastoma by inhibiting angiogenesis, which is crucial for tumor growth. Its repurposing could provide a novel therapeutic strategy given the challenges in current glioblastoma treatments.",
+      "score": 0.3958,
+      "pmids": [
+        "38891882"
+      ],
+      "mechanism_terms": [
+        "anti-angiogenic",
+        "neovascularization"
+      ],
+      "contexts": [
+        {
+          "model": "in_vitro",
+          "outcome": "benefit"
+        }
+      ],
+      "extractor_confidence": 0.9
+    },
+    {
+      "rank": 2,
+      "drug_name": "stiripentol",
+      "normalized_name": "stiripentol",
+      "mechanism": "Stiripentol inhibits metabolic pathways that are reprogrammed in glioblastoma cells.",
+      "evidence_tier": "preclinical",
+      "rationale": "Stiripentol was identified as a promising candidate for glioblastoma treatment due to its effects on cell viability in GBM cells. Its existing FDA approval for Dravet syndrome supports its potential for rapid clinical application.",
+      "score": 0.3242,
+      "pmids": [
+        "36195821"
+      ],
+      "mechanism_terms": [
+        "metabolic inhibitors"
+      ],
+      "contexts": [
+        {
+          "model": "in_vitro",
+          "outcome": "benefit"
+        }
+      ],
+      "extractor_confidence": 0.85
+    }
+  ]
+}

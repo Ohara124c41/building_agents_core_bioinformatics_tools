@@ -1,0 +1,5 @@
+{"timestamp": "2025-11-09T21:25:46.655490Z", "disease": "Idiopathic pulmonary fibrosis", "step": "retrieve", "count": 12, "k": 12}
+{"timestamp": "2025-11-09T21:25:46.655642Z", "disease": "Idiopathic pulmonary fibrosis", "step": "evaluate", "confidence": 0.704695476591587, "tau": 0.66}
+{"timestamp": "2025-11-09T21:25:46.655746Z", "disease": "Idiopathic pulmonary fibrosis", "step": "rerank", "top": 5}
+{"timestamp": "2025-11-09T21:25:54.665119Z", "disease": "Idiopathic pulmonary fibrosis", "step": "extract", "candidate_count": 2}
+{"timestamp": "2025-11-09T21:25:54.681452Z", "disease": "Idiopathic pulmonary fibrosis", "step": "synthesize", "candidates": 2, "json": "outputs/brief_idiopathic-pulmonary-fibrosis.json", "markdown": "outputs/brief_idiopathic-pulmonary-fibrosis.md"}
